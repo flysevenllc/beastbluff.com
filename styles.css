@@ -84,7 +84,7 @@ main {
 .wordmark {
   font-family: 'Cinzel', Georgia, serif;
   font-weight: 900;
-  font-size: clamp(40px, 9vw, 80px);
+  font-size: clamp(34px, 7.5vw, 64px);
   line-height: 0.95;
   letter-spacing: 0.045em;
   margin: 0;
@@ -139,7 +139,7 @@ main {
 
 .signup {
   text-align: center;
-  padding: clamp(16px, 2.8vw, 28px) clamp(16px, 3vw, 32px);
+  padding: clamp(12px, 2vw, 20px) clamp(14px, 2.5vw, 26px);
   background: linear-gradient(180deg, rgba(46, 16, 101, 0.35), rgba(14, 9, 38, 0.65));
   border: 1px solid var(--purple-line);
   border-radius: 14px;
@@ -151,8 +151,8 @@ main {
 .signup h2 {
   font-family: 'Cinzel', Georgia, serif;
   font-weight: 900;
-  font-size: clamp(20px, 3.5vw, 28px);
-  margin: 0 0 10px;
+  font-size: clamp(18px, 3vw, 24px);
+  margin: 0 0 6px;
   color: var(--gold);
   letter-spacing: 0.03em;
 }
@@ -162,11 +162,42 @@ main {
   max-width: 460px;
   background: #ffffff;
   border-radius: 10px;
-  padding: 4px;
+  padding: 0;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
 }
 
 .ml-embedded { color: #0f172a; }
+
+/* Compress MailerLite's internal padding */
+.ml-form-embedContainer,
+.ml-form-align-center,
+.ml-form-embedWrapper {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.ml-form-embedBody,
+.ml-form-embedContent,
+.ml-form-formContent {
+  padding: 10px 14px !important;
+  margin: 0 !important;
+}
+.ml-form-embedBody h4,
+.ml-form-embedContent h4,
+.ml-form-embedBody p,
+.ml-form-embedContent p {
+  margin: 0 0 8px !important;
+  line-height: 1.35 !important;
+}
+.ml-form-embedSubmit,
+.ml-form-formContent .ml-form-fieldRow {
+  margin-bottom: 6px !important;
+  padding: 0 !important;
+}
+.ml-form-embedPermissions {
+  padding: 0 !important;
+  margin-top: 4px !important;
+}
 
 footer {
   text-align: center;
