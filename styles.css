@@ -213,6 +213,7 @@ footer p { margin: 0; }
   .eyebrow { font-size: 9px; letter-spacing: 0.26em; margin-bottom: 8px; }
   .form-frame { padding: 2px; }
   main { padding-top: 16px; }
+  .lb-teaser { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
